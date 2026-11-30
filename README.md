@@ -70,7 +70,7 @@ billflow/
 │  ├─ Scenarios.java    the four scenarios, bill listing, payment entry
 │  └─ Main.java         CLI entry point, menu and argument parsing
 ├─ sql/
-│  ├─ schema.sql        DDL: 12 tables, keys, CHECKs, one partial unique index
+│  ├─ schema.sql        DDL: 21 tables, keys, CHECKs, one partial unique index
 │  ├─ seed.sql          demo data (dates generated relative to CURRENT_DATE)
 │  └─ scenarios.sql     the four scenarios written as plain SQL
 ├─ lib/postgresql-42.7.4.jar
@@ -81,7 +81,7 @@ billflow/
 
 ## Data model
 
-The ER model maps to twelve tables. The interesting parts:
+The ER model maps to twenty-one tables: The interesting parts:
 
 | ER construct | Relational implementation | Why |
 |---|---|---|

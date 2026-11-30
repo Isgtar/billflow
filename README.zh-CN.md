@@ -48,7 +48,7 @@ JDBC 驱动已放在 `lib/`，clone 下来即可运行。
 ```
 billflow/
 ├─ src/billflow/       Db / Scenarios / Main
-├─ sql/schema.sql      12 张表的 DDL
+├─ sql/schema.sql      21 张表的 DDL
 ├─ sql/seed.sql        演示数据（日期相对 CURRENT_DATE 生成）
 ├─ sql/scenarios.sql   四个场景的纯 SQL 版
 ├─ lib/                postgresql-42.7.4.jar
