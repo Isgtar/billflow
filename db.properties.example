@@ -1,0 +1,12 @@
+# Copy this file to db.properties and fill in your own values.
+#
+#   url      JDBC url of the database
+#   user     database account
+#   password its password
+#
+# The bundled demo cluster (db-start.bat) listens on port 55432 with trust
+# authentication, so an empty password works there.
+
+url=jdbc:postgresql://127.0.0.1:5432/billflow
+user=postgres
+password=

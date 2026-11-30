@@ -1,0 +1,17 @@
+# build output
+out/
+*.class
+
+# local database cluster used by db-start.bat
+pgdata/
+pg.log
+
+# local connection settings (may contain a password)
+db.properties
+
+# os / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
