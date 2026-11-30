@@ -81,7 +81,7 @@ billflow/
 
 ## Data model
 
-The ER model maps to twenty-one tables: The interesting parts:
+The ER model maps to twenty-one tables. The interesting parts:
 
 | ER construct | Relational implementation | Why |
 |---|---|---|
